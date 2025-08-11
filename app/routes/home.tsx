@@ -21,7 +21,6 @@ export default function Home() {
 
       </div>
 
-    </section>
       {resumes.length > 0 && (
         <div className="resumes-section">
             {resumes.map((resume) => (
@@ -30,6 +29,10 @@ export default function Home() {
         
         </div>
       )}
+
+
+    </section>
+
 
     
 
